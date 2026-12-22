@@ -12,6 +12,8 @@
     { "src": "^/blog-detail(?:\\.html)?/?$", "dest": "/blog-detail.html" },
     { "src": "^/service-detail(?:\\.html)?/?$", "dest": "/service-detail.html" },
     { "src": "^/products(?:\\.html)?/?$", "dest": "/products.html" },
+    { "src": "^/indian-taxation(?:\\.html)?/?$", "dest": "/indian-taxation.html" },
+    { "src": "^/us-taxation(?:\\.html)?/?$", "dest": "/us-taxation.html" },
     { "src": "^/contact(?:\\.html)?/?$", "dest": "/contact.html" },
     { "src": "^/privacy-policy(?:\\.html)?/?$", "dest": "/privacy-policy.html" },
     { "src": "^/cma-study/?$", "dest": "/services.html?service=project-reporting" }
