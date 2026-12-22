@@ -1713,3 +1713,7 @@ button, input, textarea, select {
 @media(max-width:900px){.tax-layout{grid-template-columns:minmax(0,1fr);gap:28px}.tax-aside{position:static}}
 /* Eight nav links need the menu button below this width */
 @media (max-width:1200px){.desktop-nav{display:none}.mobile-toggle{display:flex}}
+.tax-services li{padding:0}
+.tax-services a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;color:var(--navy-primary);font-weight:600}
+.tax-services a::after{content:"›"}
+.tax-services a:hover{text-decoration:underline}

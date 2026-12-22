@@ -1,4 +1,123 @@
 const serviceDetails = {
+  "nri-returns": {
+    "title": "NRI Tax Returns",
+    "image": "images/it-filings.svg",
+    "summary": "Indian return filing for non-residents, including residential status and treaty relief.",
+    "points": [
+      "Residential status review",
+      "Return preparation and filing",
+      "Treaty relief and foreign tax credit guidance",
+      "Capital gains and rental income reporting"
+    ],
+    "documents": [
+      "PAN and passport",
+      "Days of stay in India",
+      "Indian income and TDS statements",
+      "Foreign tax residency details"
+    ]
+  },
+  "tax-notices": {
+    "title": "Income Tax & GST Notices",
+    "image": "images/audit-support.svg",
+    "summary": "Help in understanding and replying to income tax and GST notices.",
+    "points": [
+      "Review of the notice and deadline",
+      "Reconciliation of records",
+      "Drafting and filing the reply",
+      "Follow-up on further queries"
+    ],
+    "documents": [
+      "Copy of the notice",
+      "Filed returns",
+      "Books and bank statements",
+      "Earlier correspondence"
+    ]
+  },
+  "us-tax-returns": {
+    "title": "US Tax Returns",
+    "image": "images/it-filings.svg",
+    "summary": "Federal return support for resident, nonresident and dual-status filers.",
+    "points": [
+      "Filing status and residency review",
+      "Form 1040 or 1040-NR preparation",
+      "Extension requests",
+      "Estimated tax planning"
+    ],
+    "documents": [
+      "Passport and visa history",
+      "SSN or ITIN",
+      "W-2 and 1099 forms",
+      "Previous US return"
+    ]
+  },
+  "fbar-fatca": {
+    "title": "FBAR & FATCA Reporting",
+    "image": "images/audit-support.svg",
+    "summary": "Reporting of Indian and other non-US accounts and assets.",
+    "points": [
+      "Threshold review",
+      "FBAR (FinCEN 114) filing",
+      "Form 8938 preparation",
+      "Review of Indian mutual funds for PFIC reporting"
+    ],
+    "documents": [
+      "List of foreign accounts",
+      "Highest balance for each in the year",
+      "Mutual fund statements",
+      "Previous FBAR filings"
+    ]
+  },
+  "foreign-tax-credit": {
+    "title": "Foreign Tax Credit",
+    "image": "images/tax-planning.svg",
+    "summary": "Credit for tax paid in India on income also taxable in the US.",
+    "points": [
+      "Income and tax mapping across both years",
+      "Form 1116 preparation",
+      "India–US treaty review",
+      "Carryover tracking"
+    ],
+    "documents": [
+      "Indian return",
+      "TDS certificates and challans",
+      "US income forms",
+      "Previous Form 1116, if any"
+    ]
+  },
+  "itin": {
+    "title": "ITIN Applications",
+    "image": "images/pan-tan-registration.svg",
+    "summary": "Support in applying for a US Individual Taxpayer Identification Number.",
+    "points": [
+      "Eligibility check",
+      "Form W-7 preparation",
+      "Identity document guidance",
+      "Submission follow-up"
+    ],
+    "documents": [
+      "Passport",
+      "Visa details",
+      "Tax return or qualifying exception proof",
+      "Spouse or dependent details, if applying"
+    ]
+  },
+  "us-india-filing": {
+    "title": "US and India Filing Coordination",
+    "image": "images/financial-advisory.svg",
+    "summary": "One review of your filings in both countries so income and credits match.",
+    "points": [
+      "Tax year alignment (April–March and calendar year)",
+      "Income reported consistently",
+      "Treaty position review",
+      "Filing calendar for both countries"
+    ],
+    "documents": [
+      "Indian and US returns",
+      "Income statements from both countries",
+      "Foreign account statements",
+      "Travel dates"
+    ]
+  },
   "it-filings": {
     title: "IT Filings",
     image: "images/it-filings.svg",
@@ -217,7 +336,14 @@ const serviceOrder = [
   "tds-returns",
   "business-loans",
   "audit-support",
-  "tax-planning"
+  "tax-planning",
+  "nri-returns",
+  "tax-notices",
+  "us-tax-returns",
+  "fbar-fatca",
+  "foreign-tax-credit",
+  "itin",
+  "us-india-filing"
 ];
 
 const params = new URLSearchParams(window.location.search);
