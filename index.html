@@ -92,7 +92,6 @@
         <a href="services.html">Services</a>
         <a href="indian-taxation.html">Indian Tax</a>
         <a href="us-taxation.html">US Tax</a>
-        <a href="#calculator">Tax Calculator</a>
         <a href="Blog.html">Articles</a>
         <a href="products.html">Supplies</a>
         <a href="contact.html">Contact</a>
@@ -117,7 +116,6 @@
         <a href="services.html">Services</a>
         <a href="indian-taxation.html">Indian Tax</a>
         <a href="us-taxation.html">US Tax</a>
-        <a href="#calculator">Tax Calculator</a>
         <a href="Blog.html">Articles</a>
         <a href="products.html">Supplies</a>
         <a href="contact.html">Contact</a>
@@ -144,9 +142,6 @@
           <div class="hero-btn-row">
             <a href="contact.html" class="btn btn-primary">
               <span>Schedule a Consultation</span>
-            </a>
-            <a href="#calculator" class="btn btn-secondary">
-              <span>Old vs. New Tax Calculator</span>
             </a>
           </div>
 
@@ -214,114 +209,6 @@
         </div>
       </div>
     </div>
-
-    <!-- TAX REGIME WORKSHEET & ESTIMATOR -->
-    <section class="section-block" id="calculator" aria-labelledby="calc-title">
-      <div class="section-head">
-        <span class="section-eyebrow">Tax Assessment Tool</span>
-        <h2 id="calc-title" class="section-title">Old vs. New Tax Regime Estimator</h2>
-        <p class="section-desc">Assess your estimated personal income tax liability under both statutory regimes, including Budget 2024 revisions (₹75,000 Standard Deduction &amp; Section 87A rebate).</p>
-      </div>
-
-      <div class="calc-worksheet-card">
-        <!-- Input Form (Worksheet Style) -->
-        <form class="calc-worksheet-form" id="tax-calculator-form" onsubmit="return false;">
-          <h3 class="calc-form-title">Income &amp; Deductions Worksheet</h3>
-          <p class="calc-form-subtitle">Enter your financial figures to compare tax liability side by side.</p>
-
-          <div class="calc-row">
-            <label for="calc-income">
-              <span>Annual Gross Salary / Professional Receipts</span>
-              <span class="sub-text">FY 2024-25 / AY 2025-26 &amp; AY 2026-27</span>
-            </label>
-            <div class="input-with-symbol">
-              <span class="symbol-prefix">₹</span>
-              <input type="number" id="calc-income" class="calc-input" value="1200000" min="0" max="50000000" step="25000">
-            </div>
-            <input type="range" id="calc-income-slider" class="calc-range" value="1200000" min="300000" max="5000000" step="25000" aria-label="Annual income slider">
-          </div>
-
-          <div class="calc-row">
-            <label for="calc-80c">
-              <span>Section 80C Deductions (Old Regime)</span>
-              <span class="sub-text">EPF, PPF, ELSS, Life Insurance (Max ₹1.5L)</span>
-            </label>
-            <div class="input-with-symbol">
-              <span class="symbol-prefix">₹</span>
-              <input type="number" id="calc-80c" class="calc-input" value="150000" min="0" max="150000" step="5000">
-            </div>
-          </div>
-
-          <div class="calc-row">
-            <label for="calc-80d">
-              <span>Health Insurance (Section 80D - Old Regime)</span>
-              <span class="sub-text">Self, Family &amp; Senior Citizen Parents (Max ₹75K)</span>
-            </label>
-            <div class="input-with-symbol">
-              <span class="symbol-prefix">₹</span>
-              <input type="number" id="calc-80d" class="calc-input" value="25000" min="0" max="75000" step="5000">
-            </div>
-          </div>
-
-          <div class="calc-row">
-            <label for="calc-hra">
-              <span>HRA Exemption or Home Loan Interest (Section 24)</span>
-              <span class="sub-text">Housing loan interest up to ₹2,00,000</span>
-            </label>
-            <div class="input-with-symbol">
-              <span class="symbol-prefix">₹</span>
-              <input type="number" id="calc-hra" class="calc-input" value="100000" min="0" max="500000" step="10000">
-            </div>
-          </div>
-        </form>
-
-        <!-- Computation Breakdown -->
-        <div class="calc-worksheet-output">
-          <div>
-            <div class="output-header">
-              <h3>Comparative Tax Computation</h3>
-              <p>Values include 4% Health &amp; Education Cess and applicable Section 87A rebates.</p>
-              <div id="calc-recommendation" class="recommendation-pill badge-new-regime">Computing optimal regime...</div>
-            </div>
-
-            <div class="regime-table-wrap" style="margin-top: 18px;">
-              <table class="regime-table">
-                <thead>
-                  <tr>
-                    <th>Statutory Regime</th>
-                    <th>Standard Deduction</th>
-                    <th style="text-align: right;">Total Tax</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><strong>Old Tax Regime</strong></td>
-                    <td>₹50,000 + 80C/80D/HRA</td>
-                    <td class="tax-number" id="calc-old-tax">₹0</td>
-                  </tr>
-                  <tr style="background-color: var(--navy-surface);">
-                    <td><strong>New Tax Regime (Sec 115BAC)</strong></td>
-                    <td>₹75,000 Standard</td>
-                    <td class="tax-number" id="calc-new-tax" style="color: var(--navy-primary);">₹0</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <div class="savings-highlight-box" style="margin-top: 18px;">
-              <span>Difference in Tax Liability:</span>
-              <strong id="calc-savings-amount">₹0</strong>
-            </div>
-          </div>
-
-          <div>
-            <a href="https://wa.me/917661962823" id="calc-whatsapp-btn" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
-              <span>Consult Our Tax Specialist on WhatsApp</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- CORE PRACTICE AREAS -->
     <section class="section-block" style="border-top: 1px solid var(--border-hairline);" aria-labelledby="practices-title">
@@ -638,7 +525,6 @@
         <div class="footer-col-nav">
           <h4>Resources</h4>
           <ul>
-            <li><a href="#calculator">Tax Regime Estimator</a></li>
             <li><a href="Blog.html">Articles &amp; Statutory Circulars</a></li>
             <li><a href="products.html">Office &amp; Business Supplies</a></li>
             <li><a href="privacy-policy.html">Privacy &amp; Affiliate Policy</a></li>

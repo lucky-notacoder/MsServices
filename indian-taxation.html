@@ -63,7 +63,6 @@
         <a href="services.html">Services</a>
         <a href="indian-taxation.html" class="active">Indian Tax</a>
         <a href="us-taxation.html">US Tax</a>
-        <a href="index.html#calculator">Tax Calculator</a>
         <a href="Blog.html">Articles</a>
         <a href="products.html">Supplies</a>
         <a href="contact.html">Contact</a>
@@ -88,7 +87,6 @@
         <a href="services.html">Services</a>
         <a href="indian-taxation.html" class="active">Indian Tax</a>
         <a href="us-taxation.html">US Tax</a>
-        <a href="index.html#calculator">Tax Calculator</a>
         <a href="Blog.html">Articles</a>
         <a href="products.html">Supplies</a>
         <a href="contact.html">Contact</a>
@@ -108,13 +106,25 @@
 
   <main class="page-content-container tax-layout" id="main-content">
     <aside class="tax-aside">
-      <nav aria-label="On this page"><h2>On this page</h2><ul><li><a href="#s1">Income tax slabs: new regime (default)</a></li><li><a href="#s2">Old regime (opt in)</a></li><li><a href="#s3">Dates to plan for</a></li><li><a href="#s4">Our services</a></li></ul></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul><li><a href="#calculator">Tax calculator</a></li><li><a href="#s1">Income tax slabs: new regime (default)</a></li><li><a href="#s2">Old regime (opt in)</a></li><li><a href="#s3">Dates to plan for</a></li><li><a href="#s4">Our services</a></li></ul></nav>
       <div class="tax-contact"><p>Discuss your filing with a consultant.</p>
       <a href="https://wa.me/917661962823?text=Hi%20MS%20Services,%20I%20need%20help%20with%20Indian%20taxation." target="_blank" rel="noopener" class="btn btn-whatsapp">Ask on WhatsApp</a>
     <a href="contact.html" class="btn btn-secondary">Send a message</a>
       </div>
     </aside>
     <div class="tax-body">
+    <section class="tax-section" id="calculator">
+      <h2>Tax calculator</h2>
+      <div class="calc-worksheet-card tax-calc">
+        <form class="calc-worksheet-form" id="in-form" onsubmit="return false;"><div class="calc-row"><label for="in-income">Annual gross salary (up to ₹50 lakh)</label><div class="input-with-symbol"><span class="symbol-prefix">₹</span><input type="number" id="in-income" class="calc-input" value="1500000" min="0"></div></div><div class="calc-row"><label for="in-80c">80C investments (old regime)</label><div class="input-with-symbol"><span class="symbol-prefix">₹</span><input type="number" id="in-80c" class="calc-input" value="150000" min="0"></div></div><div class="calc-row"><label for="in-80d">Health insurance, 80D (old regime)</label><div class="input-with-symbol"><span class="symbol-prefix">₹</span><input type="number" id="in-80d" class="calc-input" value="25000" min="0"></div></div><div class="calc-row"><label for="in-hra">Exempt HRA (old regime)</label><div class="input-with-symbol"><span class="symbol-prefix">₹</span><input type="number" id="in-hra" class="calc-input" value="0" min="0"></div></div><div class="calc-row"><label for="in-loan">Home loan interest (old regime)</label><div class="input-with-symbol"><span class="symbol-prefix">₹</span><input type="number" id="in-loan" class="calc-input" value="0" min="0"></div></div><div class="calc-row"><label for="in-paid">Tax already paid (TDS + advance tax)</label><div class="input-with-symbol"><span class="symbol-prefix">₹</span><input type="number" id="in-paid" class="calc-input" value="0" min="0"></div></div></form>
+        <div class="calc-worksheet-output" aria-live="polite">
+          <h3>Estimated tax, 2026-27</h3><p id="in-result" class="recommendation-pill badge-new-regime"></p>
+          <table class="regime-table"><tbody><tr><td>Old regime</td><td class="tax-number" id="in-old"></td></tr><tr><td>New regime</td><td class="tax-number" id="in-new"></td></tr></tbody></table>
+          <p><strong id="in-balance-new"></strong><br><strong id="in-balance-old"></strong></p>
+          <p>Salaried residents below 60. Includes 4% cess and rebate. Excludes surcharge and capital gains.</p>
+        </div>
+      </div>
+    </section>
     <section class="tax-section" id="s1">
       <h2>Income tax slabs: new regime (default)</h2>
       <div class="tax-table-wrap"><table class="tax-table"><caption>Individuals, all ages</caption><thead><tr><th scope="col">Taxable income</th><th scope="col">Rate</th></tr></thead><tbody><tr><td>Up to ₹4,00,000</td><td>Nil</td></tr><tr><td>₹4,00,001 – 8,00,000</td><td>5%</td></tr><tr><td>₹8,00,001 – 12,00,000</td><td>10%</td></tr><tr><td>₹12,00,001 – 16,00,000</td><td>15%</td></tr><tr><td>₹16,00,001 – 20,00,000</td><td>20%</td></tr><tr><td>₹20,00,001 – 24,00,000</td><td>25%</td></tr><tr><td>Above ₹24,00,000</td><td>30%</td></tr></tbody></table></div><p>Standard deduction for salaried people is ₹75,000. Residents with taxable income up to ₹12 lakh get a rebate that removes tax on slab-rate income. Special-rate income such as capital gains is treated differently. Add 4% cess, and surcharge above ₹50 lakh.</p>
@@ -165,7 +175,6 @@
         <div class="footer-col-nav">
           <h4>Resources</h4>
           <ul>
-            <li><a href="index.html#calculator">Tax Regime Estimator</a></li>
             <li><a href="Blog.html">Articles &amp; Statutory Circulars</a></li>
             <li><a href="products.html">Office &amp; Business Supplies</a></li>
             <li><a href="privacy-policy.html">Privacy &amp; Affiliate Policy</a></li>
@@ -197,5 +206,6 @@
   </a>
 
   <script src="script.js"></script>
+  <script src="tax-calculator.js"></script>
 </body>
 </html>

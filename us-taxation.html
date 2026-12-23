@@ -63,7 +63,6 @@
         <a href="services.html">Services</a>
         <a href="indian-taxation.html">Indian Tax</a>
         <a href="us-taxation.html" class="active">US Tax</a>
-        <a href="index.html#calculator">Tax Calculator</a>
         <a href="Blog.html">Articles</a>
         <a href="products.html">Supplies</a>
         <a href="contact.html">Contact</a>
@@ -88,7 +87,6 @@
         <a href="services.html">Services</a>
         <a href="indian-taxation.html">Indian Tax</a>
         <a href="us-taxation.html" class="active">US Tax</a>
-        <a href="index.html#calculator">Tax Calculator</a>
         <a href="Blog.html">Articles</a>
         <a href="products.html">Supplies</a>
         <a href="contact.html">Contact</a>
@@ -108,13 +106,25 @@
 
   <main class="page-content-container tax-layout" id="main-content">
     <aside class="tax-aside">
-      <nav aria-label="On this page"><h2>On this page</h2><ul><li><a href="#s1">Federal income tax brackets</a></li><li><a href="#s2">Dates to plan for</a></li><li><a href="#s3">Indian accounts and income</a></li><li><a href="#s4">Our services</a></li></ul></nav>
+      <nav aria-label="On this page"><h2>On this page</h2><ul><li><a href="#calculator">Tax calculator</a></li><li><a href="#s1">Federal income tax brackets</a></li><li><a href="#s2">Dates to plan for</a></li><li><a href="#s3">Indian accounts and income</a></li><li><a href="#s4">Our services</a></li></ul></nav>
       <div class="tax-contact"><p>Discuss your filing with a consultant.</p>
       <a href="https://wa.me/917661962823?text=Hi%20MS%20Services,%20I%20need%20help%20with%20US%20taxation." target="_blank" rel="noopener" class="btn btn-whatsapp">Ask on WhatsApp</a>
     <a href="contact.html" class="btn btn-secondary">Send a message</a>
       </div>
     </aside>
     <div class="tax-body">
+    <section class="tax-section" id="calculator">
+      <h2>Tax calculator</h2>
+      <div class="calc-worksheet-card tax-calc">
+        <form class="calc-worksheet-form" id="us-form" onsubmit="return false;"><div class="calc-row"><label for="us-status">Filing status</label><select id="us-status" class="calc-input"><option value="single">Single</option><option value="joint">Married filing jointly</option></select></div><div class="calc-row"><label for="us-income">Annual wages</label><div class="input-with-symbol"><span class="symbol-prefix">$</span><input type="number" id="us-income" class="calc-input" value="100000" min="0"></div></div><div class="calc-row"><label for="us-paid">Federal tax already paid (W-2 withholding + estimated payments)</label><div class="input-with-symbol"><span class="symbol-prefix">$</span><input type="number" id="us-paid" class="calc-input" value="0" min="0"></div></div></form>
+        <div class="calc-worksheet-output" aria-live="polite">
+          <h3>Estimated federal tax, 2026</h3>
+          <table class="regime-table"><tbody><tr><td>Taxable income</td><td class="tax-number" id="us-taxable"></td></tr><tr><td>Federal income tax</td><td class="tax-number" id="us-tax"></td></tr></tbody></table>
+          <p><strong id="us-balance"></strong></p>
+          <p>Residents and citizens using the standard deduction. Excludes credits, state tax, Social Security and Medicare.</p>
+        </div>
+      </div>
+    </section>
     <section class="tax-section" id="s1">
       <h2>Federal income tax brackets</h2>
       <div class="tax-table-wrap"><table class="tax-table"><caption>Each rate applies only to income within its band</caption><thead><tr><th scope="col">Rate</th><th scope="col">Single</th><th scope="col">Married filing jointly</th></tr></thead><tbody><tr><td>10%</td><td>Up to $12,400</td><td>Up to $24,800</td></tr><tr><td>12%</td><td>Over $12,400</td><td>Over $24,800</td></tr><tr><td>22%</td><td>Over $50,400</td><td>Over $100,800</td></tr><tr><td>24%</td><td>Over $105,700</td><td>Over $211,400</td></tr><tr><td>32%</td><td>Over $201,775</td><td>Over $403,550</td></tr><tr><td>35%</td><td>Over $256,225</td><td>Over $512,450</td></tr><tr><td>37%</td><td>Over $640,600</td><td>Over $768,700</td></tr></tbody></table></div><p>Standard deduction: $16,100 single or married filing separately, $32,200 married filing jointly, $24,150 head of household. Nonresident aliens generally cannot claim it, though students and apprentices from India have a treaty exception. State taxes are separate.</p>
@@ -165,7 +175,6 @@
         <div class="footer-col-nav">
           <h4>Resources</h4>
           <ul>
-            <li><a href="index.html#calculator">Tax Regime Estimator</a></li>
             <li><a href="Blog.html">Articles &amp; Statutory Circulars</a></li>
             <li><a href="products.html">Office &amp; Business Supplies</a></li>
             <li><a href="privacy-policy.html">Privacy &amp; Affiliate Policy</a></li>
@@ -197,5 +206,6 @@
   </a>
 
   <script src="script.js"></script>
+  <script src="tax-calculator.js"></script>
 </body>
 </html>

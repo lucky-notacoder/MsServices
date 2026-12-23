@@ -1717,3 +1717,5 @@ button, input, textarea, select {
 .tax-services a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;color:var(--navy-primary);font-weight:600}
 .tax-services a::after{content:"›"}
 .tax-services a:hover{text-decoration:underline}
+.tax-calc{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tax-calc select.calc-input{width:100%}
